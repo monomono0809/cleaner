@@ -1,0 +1,11 @@
+tools/
+.claude/
+진단/
+정리/
+정리본/
+README.md
+*.csv
+*.xlsx
+!data/*.csv
+!data/*.xlsx
+
